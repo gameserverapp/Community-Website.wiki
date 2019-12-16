@@ -15,7 +15,7 @@ If you registered a web-domain somewhere, please make sure the DNS is ready. If 
 1. Edit the DNS for your domain.
 2. Create an `A-record` for your domain and set the IP for your droplet as the target.
 
-In the example below, we configured a the domain `gsa.mywebsite.com`:
+In the example below, we configured a the domain `gsa.mywebsite.com`. Please note that each domain provider has a different way of setting this up. **If you do not understand or run into problems, please contact their support.**
 
 ![](https://i.imgur.com/HZFRjUv.png)
 
