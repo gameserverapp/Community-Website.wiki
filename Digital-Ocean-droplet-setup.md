@@ -33,10 +33,3 @@ In the console, paste
 ``
 wget -O install.sh https://raw.githubusercontent.com/GameserverApp/Community-Website/master/scripts/install.sh && chmod +x install.sh && bash install.sh
 `` and press `enter`
-
-# Setup an SSL certificate for your website
-For security purposes, you should setup an SSL certificate. 
-
-**Replace DOMAIN with your full domain.**
-
-`certbot --nginx -d DOMAIN`
