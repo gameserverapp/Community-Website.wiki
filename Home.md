@@ -6,10 +6,6 @@ The Community website is build upon the [Laravel Framework 5.4](https://laravel.
 ### MVC
 Laravel is build using a MVC (model view controller) structure. The models in the Community website represent API models and are automatically converted into models for you.
 
-### Custom theme
-To load your custom theme, please navigate to the website settings on the GSA dashboard and [select the custom theme](https://dash.gameserverapp.com/community/settings). This will add a `theme-custom` class to the body element.
-This will activate the styles from `resources/assets/sass/v2/layout/themes/custom/index.scss`.
-
 # Community website basics
 The Community Website retrieves all information from GSA using the GSA API. This includes the page setup. You can use the page builder to build up a page or build a custom page. All features and data is available to both page builder pages and custom pages. To create new page builder blocks, GSA has to add these to the page builder.
 
