@@ -1,7 +1,7 @@
 This guide is setup to help you create your own server with Digital Ocean. You are not limited to Digital Ocean, but the steps might be a bit different.
 
 # Setup your droplet
-Order your [Digital Ocean LEMP server](https://cloud.digitalocean.com/droplets/new?i=f11f82&appId=51114830&type=applications&size=s-1vcpu-1gb&region=ams3). 
+Order your [Digital Ocean LEMP server](https://cloud.digitalocean.com/droplets/new?size=s-1vcpu-1gb&appId=126452293&type=applications&image=lemp-20-04). 
 
 1. A $5 /mo droplet is perfect for the job.
 2. Pick a region that is closest to you.
