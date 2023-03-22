@@ -1,4 +1,4 @@
-# PLEASE NOTE! Due to updates on Digital Ocean is this guide no longer working. You can still use it for reference if you have experience.
+# PLEASE NOTE! Due to updates at Digital Ocean is this guide no longer working. You can still use it for reference if you have experience.
 
 This guide is setup to help you create your own server with Digital Ocean. You are not limited to Digital Ocean, but the steps might be a bit different.
 
