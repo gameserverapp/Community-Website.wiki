@@ -1,4 +1,4 @@
-This guide assumes you installed the Community website using the [Digital Ocean droplet setup guide](https://github.com/GameserverApp/Community-Website/wiki/Digital-Ocean-droplet-setup).
+This guide assumes you installed the Community website using the [Self‐hosted Cloud VPS Community website](https://github.com/gameserverapp/Community-Website/wiki/Self%E2%80%90hosted-Cloud-VPS-Community-website).
 
 By default the git repository will download code from the main GSA repo.
 If you want it to switch over to your own, you need to [add a remote origin](https://help.github.com/en/github/using-git/adding-a-remote).
